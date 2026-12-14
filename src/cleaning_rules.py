@@ -1,26 +1,46 @@
-from datetime import datetime
 
-DATE_FORMATS = ["%Y-%m-%d", "%d/%m/%Y", "%b %d, %Y"]
+from datetime import datetime
+from math import isfinite
+
+DATE_FORMATS = [
+    "%Y-%m-%d",
+    "%d/%m/%Y",
+    "%b %d, %Y"
+]
 
 
 def parse_order_date(date_text):
+    if not date_text or not date_text.strip():
+        return None
+
     for date_format in DATE_FORMATS:
         try:
-            return datetime.strptime(date_text.strip(), date_format)
+            return datetime.strptime(
+                date_text.strip(),
+                date_format
+            )
         except ValueError:
             continue
+
     return None
 
 
 def validate_amount(amount_text):
-    amount_text = amount_text.strip()
+    if amount_text is None:
+        return None, "Missing amount"
+
+    amount_text = str(amount_text).strip()
+
+    if amount_text == "":
+        return None, "Missing amount"
 
     try:
         amount = float(amount_text)
-    except ValueError:
-        if amount_text == "":
-            return None, "Missing amount"
+    except (ValueError, TypeError):
         return None, "Non-numeric amount"
+
+    if not isfinite(amount):
+        return None, "Amount must be a finite number"
 
     if amount <= 0:
         return None, "Amount must be greater than zero"
@@ -37,4 +57,7 @@ def is_duplicate_order(order_id, seen_order_ids):
 
 
 def normalize_customer_name(name):
-    return " ".join(name.split()).title()
+    if not name:
+        return ""
+
+    return " ".join(str(name).split()).title()

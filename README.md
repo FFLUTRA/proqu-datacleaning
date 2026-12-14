@@ -1,4 +1,3 @@
-
 # Shop Orders Data Cleaning & Analytics
 
 ## Project Overview
@@ -48,18 +47,20 @@ Supports the following date formats:
 - `DD/MM/YYYY`
 - `Mon DD, YYYY`
 
-Dates that cannot be parsed are rejected and recorded with a validation reason.
+Dates that cannot be parsed, including empty dates, are rejected and recorded with a validation reason.
 
 ### 3. Amount Validation
 
 - Accepts valid numeric amounts greater than zero.
 - Rejects missing, blank, non-numeric, zero, and negative amounts.
+- Rejects non-finite numeric values such as `NaN`, `Infinity`, and `-Infinity`.
 - Records the corresponding rejection reason.
 
 ### 4. Customer Name Normalization
 
 - Removes unnecessary leading, trailing, and extra spaces.
 - Converts customer names to title case.
+- Handles empty customer names.
 - Helps standardize customer records for reporting.
 
 ### 5. Rejected Records
@@ -150,12 +151,15 @@ python -m unittest discover -s tests -v
 The tests verify:
 
 - Duplicate order detection.
-- Amount validation.
+- Valid and invalid amounts.
+- Missing amounts.
+- Non-finite numeric values (`NaN`, `Infinity`, and `-Infinity`).
 - Supported date formats.
-- Invalid date handling.
+- Invalid and empty dates.
 - Customer name normalization.
+- Empty customer names.
 
-All five automated tests should pass.
+The project includes eight automated tests using Python's built-in `unittest` framework.
 
 ### Step 4: Open the Dashboard
 
@@ -194,9 +198,11 @@ The dashboard provides:
 
 Automated tests are implemented using Python's built-in `unittest` framework.
 
-The tests cover important data cleaning rules by directly testing the functions used by the cleaning process.
+The tests directly verify the cleaning functions used by the data processing workflow.
 
-The test suite includes checks for duplicate detection, amount validation, supported and invalid dates, and customer name normalization.
+The eight tests cover duplicate detection, amount validation, missing and non-finite amounts, supported and invalid dates, and customer name normalization.
+
+All eight automated tests passed during local verification.
 
 ## Decisions, Limitations & Future Improvements
 
@@ -205,7 +211,7 @@ The test suite includes checks for duplicate detection, amount validation, suppo
 - The first occurrence of each `order_id` is kept, while subsequent duplicates are skipped.
 - Three date formats are supported to handle inconsistent input data.
 - Orders with unreadable dates are rejected rather than assigned an assumed date.
-- Amounts must be numeric and greater than zero.
+- Amounts must be finite numeric values greater than zero.
 - Rejected records retain their original values and include clear rejection reasons.
 - Customer names are standardized by removing extra spaces and applying title case.
 
