@@ -1,0 +1,8 @@
+{
+    "total_records": 201,
+    "accepted_orders": 103,
+    "rejected_orders": 97,
+    "duplicate_orders": 1,
+    "invalid_dates": 25,
+    "invalid_amounts": 84
+}

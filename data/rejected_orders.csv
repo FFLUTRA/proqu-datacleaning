@@ -1,0 +1,98 @@
+order_id,order_date,customer_name,amount,rejection_reason
+1001,invalid-date,elira gashi,50,Invalid date
+1003,2026-03-15,arta krasniqi,,Missing amount
+1006,2026-01-05,arta krasniqi,-20,Amount must be greater than zero
+1007,invalid-date,ARTA KRASNIQI,50,Invalid date
+1008,"Feb 10, 2026",Besnik Hoxha,,Missing amount
+1009,2026-02-10,Liridona Mustafa,-20,Amount must be greater than zero
+1013,"Mar 15, 2026",GENT SHALA,-20,Amount must be greater than zero
+1014,2026-02-10,Besnik Hoxha,-20,Amount must be greater than zero
+1016,05/01/2026,arta krasniqi,-20,Amount must be greater than zero
+1017,2026-02-10,Besnik Hoxha,-20,Amount must be greater than zero
+1018,15/03/2026,Arta Krasniqi,-20,Amount must be greater than zero
+1027,05/01/2026,ARTA KRASNIQI,-50,Amount must be greater than zero
+1028,invalid-date,Arta  Krasniqi,100,Invalid date
+1029,"Feb 10, 2026",Arta  Krasniqi,-20,Amount must be greater than zero
+1031,05/01/2026,Drita Berisha,,Missing amount
+1033,10/02/2026,Arta Krasniqi ,-50,Amount must be greater than zero
+1035,"Jan 5, 2026",BESNIK HOXHA,,Missing amount
+1036,invalid-date,arta krasniqi,,Invalid date; Missing amount
+1040,invalid-date,arta krasniqi,100,Invalid date
+1041,"Feb 10, 2026",Arta  Krasniqi,,Missing amount
+1044,invalid-date,Drita Berisha,75,Invalid date
+1050,10/02/2026,Drita Berisha,,Missing amount
+1053,2026-02-10,ARTA KRASNIQI,,Missing amount
+1055,10/02/2026,Besnik Hoxha,-20,Amount must be greater than zero
+1056,"Mar 15, 2026",Arta Krasniqi,-20,Amount must be greater than zero
+1057,invalid-date,Drita Berisha,-20,Invalid date; Amount must be greater than zero
+1058,2026-03-15,Besnik Hoxha,-50,Amount must be greater than zero
+1059,invalid-date,GENT SHALA,-50,Invalid date; Amount must be greater than zero
+1061,"Jan 5, 2026",arta krasniqi,,Missing amount
+1062,"Jan 5, 2026",arta krasniqi,-50,Amount must be greater than zero
+1063,10/02/2026,BESNIK HOXHA,-50,Amount must be greater than zero
+1065,invalid-date,Elira Gashi,100,Invalid date
+1066,invalid-date,Besnik Hoxha,75,Invalid date
+1069,"Mar 15, 2026",Gent Shala,-50,Amount must be greater than zero
+1074,"Mar 15, 2026",Elira Gashi,-50,Amount must be greater than zero
+1075,2026-02-10,Elira Gashi,-20,Amount must be greater than zero
+1077,invalid-date,arta krasniqi,100,Invalid date
+1081,"Jan 5, 2026",Arta Krasniqi ,-50,Amount must be greater than zero
+1083,2026-03-15,Arta Krasniqi ,-20,Amount must be greater than zero
+1084,"Feb 10, 2026",elira gashi,-50,Amount must be greater than zero
+1085,"Mar 15, 2026",Arta  Krasniqi,-50,Amount must be greater than zero
+1090,"Jan 5, 2026",Elira Gashi,-20,Amount must be greater than zero
+1093,15/03/2026,Drita Berisha,-20,Amount must be greater than zero
+1095,"Mar 15, 2026",Arta  Krasniqi,-50,Amount must be greater than zero
+1096,"Mar 15, 2026",Besnik Hoxha,-20,Amount must be greater than zero
+1097,2026-03-15,Elira Gashi,-50,Amount must be greater than zero
+1098,"Jan 5, 2026",Gent Shala,-20,Amount must be greater than zero
+1101,invalid-date,Besnik Hoxha,25,Invalid date
+1105,invalid-date,arta krasniqi,-50,Invalid date; Amount must be greater than zero
+1106,"Jan 5, 2026",ARTA KRASNIQI,,Missing amount
+1108,"Mar 15, 2026",Besnik Hoxha,-50,Amount must be greater than zero
+1109,2026-02-10,Arta Krasniqi,-50,Amount must be greater than zero
+1110,invalid-date,arta krasniqi,,Invalid date; Missing amount
+1111,"Jan 5, 2026",arta krasniqi,,Missing amount
+1112,05/01/2026,Gent Shala,-50,Amount must be greater than zero
+1114,invalid-date,Arta Krasniqi ,100,Invalid date
+1115,"Mar 15, 2026",Besnik Hoxha,-50,Amount must be greater than zero
+1116,"Jan 5, 2026",arta krasniqi,-50,Amount must be greater than zero
+1117,invalid-date,Gent Shala,-20,Invalid date; Amount must be greater than zero
+1118,2026-02-10,Arta  Krasniqi,,Missing amount
+1120,15/03/2026,Drita Berisha,,Missing amount
+1124,invalid-date,Arta Krasniqi,-20,Invalid date; Amount must be greater than zero
+1125,2026-02-10,Arta Krasniqi,-50,Amount must be greater than zero
+1128,"Jan 5, 2026",Liridona Mustafa,-20,Amount must be greater than zero
+1129,2026-03-15,BESNIK HOXHA,,Missing amount
+1130,"Feb 10, 2026",Arta Krasniqi,-20,Amount must be greater than zero
+1131,"Mar 15, 2026",Arta  Krasniqi,-50,Amount must be greater than zero
+1133,2026-03-15,BESNIK HOXHA,-50,Amount must be greater than zero
+1134,05/01/2026,elira gashi,,Missing amount
+1135,"Jan 5, 2026",Arta Krasniqi,,Missing amount
+1138,"Feb 10, 2026",Arta Krasniqi,-50,Amount must be greater than zero
+1140,2026-03-15,Elira Gashi,-20,Amount must be greater than zero
+1141,invalid-date,Arta Krasniqi,,Invalid date; Missing amount
+1142,invalid-date,Arta Krasniqi,100,Invalid date
+1146,10/02/2026,Arta Krasniqi ,-50,Amount must be greater than zero
+1149,invalid-date,BESNIK HOXHA,-20,Invalid date; Amount must be greater than zero
+1150,invalid-date,Arta Krasniqi,-20,Invalid date; Amount must be greater than zero
+1153,15/03/2026,ARTA KRASNIQI,-20,Amount must be greater than zero
+1154,15/03/2026,ARTA KRASNIQI,-50,Amount must be greater than zero
+1156,2026-02-10,elira gashi,-50,Amount must be greater than zero
+1158,10/02/2026,Besnik Hoxha,,Missing amount
+1159,05/01/2026,GENT SHALA,-20,Amount must be greater than zero
+1161,"Mar 15, 2026",Arta Krasniqi,-20,Amount must be greater than zero
+1165,"Feb 10, 2026",Elira Gashi,-20,Amount must be greater than zero
+1166,15/03/2026,Arta Krasniqi,-50,Amount must be greater than zero
+1171,2026-03-15,arta krasniqi,-50,Amount must be greater than zero
+1172,15/03/2026,Arta Krasniqi,-50,Amount must be greater than zero
+1174,invalid-date,Liridona Mustafa,-50,Invalid date; Amount must be greater than zero
+1181,invalid-date,Arta Krasniqi,50,Invalid date
+1182,2026-03-15,Arta Krasniqi,-20,Amount must be greater than zero
+1183,invalid-date,arta krasniqi,75,Invalid date
+1188,2026-02-10,arta krasniqi,-20,Amount must be greater than zero
+1191,2026-02-10,BESNIK HOXHA,-20,Amount must be greater than zero
+1192,"Feb 10, 2026",Liridona Mustafa,-20,Amount must be greater than zero
+1198,10/02/2026,arta krasniqi,-20,Amount must be greater than zero
+1199,invalid-date,BESNIK HOXHA,,Invalid date; Missing amount
+1200,05/01/2026,arta krasniqi,-20,Amount must be greater than zero
