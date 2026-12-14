@@ -1,0 +1,202 @@
+order_id,order_date,customer_name,amount
+1001,invalid-date,elira gashi,50
+1002,2026-03-15,ARTA KRASNIQI,100
+1003,2026-03-15,arta krasniqi,
+1004,"Jan 5, 2026",BESNIK HOXHA,75
+1005,"Feb 10, 2026",Liridona Mustafa,100
+1006,2026-01-05,arta krasniqi,-20
+1007,invalid-date,ARTA KRASNIQI,50
+1008,"Feb 10, 2026",Besnik Hoxha,
+1009,2026-02-10,Liridona Mustafa,-20
+1010,2026-01-05,Drita Berisha,25
+1011,2026-01-05,elira gashi,100
+1011,2026-01-05,elira gashi,100
+1012,"Mar 15, 2026",arta krasniqi,100
+1013,"Mar 15, 2026",GENT SHALA,-20
+1014,2026-02-10,Besnik Hoxha,-20
+1015,10/02/2026,Gent Shala,50
+1016,05/01/2026,arta krasniqi,-20
+1017,2026-02-10,Besnik Hoxha,-20
+1018,15/03/2026,Arta Krasniqi,-20
+1019,"Feb 10, 2026",BESNIK HOXHA,50
+1020,"Mar 15, 2026",Arta Krasniqi ,50
+1021,"Mar 15, 2026",Drita Berisha,75
+1022,2026-01-05,Gent Shala,100
+1023,"Feb 10, 2026",ARTA KRASNIQI,50
+1024,2026-01-05,arta krasniqi,25
+1025,2026-01-05,Arta Krasniqi ,100
+1026,"Jan 5, 2026",arta krasniqi,100
+1027,05/01/2026,ARTA KRASNIQI,-50
+1028,invalid-date,Arta  Krasniqi,100
+1029,"Feb 10, 2026",Arta  Krasniqi,-20
+1030,05/01/2026,Liridona Mustafa,25
+1031,05/01/2026,Drita Berisha,
+1032,10/02/2026,Drita Berisha,25
+1033,10/02/2026,Arta Krasniqi ,-50
+1034,"Mar 15, 2026",Elira Gashi,100
+1035,"Jan 5, 2026",BESNIK HOXHA,
+1036,invalid-date,arta krasniqi,
+1037,"Jan 5, 2026",Besnik Hoxha,25
+1038,"Mar 15, 2026",elira gashi,50
+1039,"Mar 15, 2026",Arta Krasniqi ,25
+1040,invalid-date,arta krasniqi,100
+1041,"Feb 10, 2026",Arta  Krasniqi,
+1042,"Feb 10, 2026",BESNIK HOXHA,75
+1043,2026-01-05,Arta Krasniqi,25
+1044,invalid-date,Drita Berisha,75
+1045,10/02/2026,Besnik Hoxha,25
+1046,10/02/2026,Arta Krasniqi ,100
+1047,"Mar 15, 2026",Gent Shala,50
+1048,2026-03-15,Liridona Mustafa,100
+1049,05/01/2026,Liridona Mustafa,75
+1050,10/02/2026,Drita Berisha,
+1051,2026-02-10,Arta Krasniqi,25
+1052,05/01/2026,Drita Berisha,50
+1053,2026-02-10,ARTA KRASNIQI,
+1054,"Jan 5, 2026",Liridona Mustafa,25
+1055,10/02/2026,Besnik Hoxha,-20
+1056,"Mar 15, 2026",Arta Krasniqi,-20
+1057,invalid-date,Drita Berisha,-20
+1058,2026-03-15,Besnik Hoxha,-50
+1059,invalid-date,GENT SHALA,-50
+1060,10/02/2026,Arta Krasniqi,100
+1061,"Jan 5, 2026",arta krasniqi,
+1062,"Jan 5, 2026",arta krasniqi,-50
+1063,10/02/2026,BESNIK HOXHA,-50
+1064,15/03/2026,Elira Gashi,75
+1065,invalid-date,Elira Gashi,100
+1066,invalid-date,Besnik Hoxha,75
+1067,2026-01-05,Arta Krasniqi,25
+1068,2026-01-05,Elira Gashi,75
+1069,"Mar 15, 2026",Gent Shala,-50
+1070,2026-02-10,Elira Gashi,25
+1071,15/03/2026,Arta Krasniqi,50
+1072,"Feb 10, 2026",GENT SHALA,75
+1073,2026-01-05,Arta Krasniqi,50
+1074,"Mar 15, 2026",Elira Gashi,-50
+1075,2026-02-10,Elira Gashi,-20
+1076,"Jan 5, 2026",Arta Krasniqi ,100
+1077,invalid-date,arta krasniqi,100
+1078,"Feb 10, 2026",ARTA KRASNIQI,75
+1079,2026-03-15,elira gashi,50
+1080,15/03/2026,GENT SHALA,75
+1081,"Jan 5, 2026",Arta Krasniqi ,-50
+1082,15/03/2026,GENT SHALA,25
+1083,2026-03-15,Arta Krasniqi ,-20
+1084,"Feb 10, 2026",elira gashi,-50
+1085,"Mar 15, 2026",Arta  Krasniqi,-50
+1086,"Feb 10, 2026",Gent Shala,50
+1087,"Feb 10, 2026",GENT SHALA,50
+1088,2026-03-15,elira gashi,50
+1089,10/02/2026,Arta Krasniqi,50
+1090,"Jan 5, 2026",Elira Gashi,-20
+1091,2026-01-05,Arta Krasniqi ,75
+1092,2026-01-05,Elira Gashi,75
+1093,15/03/2026,Drita Berisha,-20
+1094,2026-01-05,arta krasniqi,100
+1095,"Mar 15, 2026",Arta  Krasniqi,-50
+1096,"Mar 15, 2026",Besnik Hoxha,-20
+1097,2026-03-15,Elira Gashi,-50
+1098,"Jan 5, 2026",Gent Shala,-20
+1099,"Jan 5, 2026",Arta  Krasniqi,50
+1100,15/03/2026,Liridona Mustafa,25
+1101,invalid-date,Besnik Hoxha,25
+1102,"Feb 10, 2026",Arta Krasniqi,100
+1103,2026-02-10,Liridona Mustafa,75
+1104,"Mar 15, 2026",Arta Krasniqi,25
+1105,invalid-date,arta krasniqi,-50
+1106,"Jan 5, 2026",ARTA KRASNIQI,
+1107,2026-02-10,Elira Gashi,25
+1108,"Mar 15, 2026",Besnik Hoxha,-50
+1109,2026-02-10,Arta Krasniqi,-50
+1110,invalid-date,arta krasniqi,
+1111,"Jan 5, 2026",arta krasniqi,
+1112,05/01/2026,Gent Shala,-50
+1113,"Jan 5, 2026",Elira Gashi,75
+1114,invalid-date,Arta Krasniqi ,100
+1115,"Mar 15, 2026",Besnik Hoxha,-50
+1116,"Jan 5, 2026",arta krasniqi,-50
+1117,invalid-date,Gent Shala,-20
+1118,2026-02-10,Arta  Krasniqi,
+1119,05/01/2026,elira gashi,100
+1120,15/03/2026,Drita Berisha,
+1121,15/03/2026,Arta  Krasniqi,50
+1122,2026-01-05,ARTA KRASNIQI,75
+1123,"Feb 10, 2026",Gent Shala,50
+1124,invalid-date,Arta Krasniqi,-20
+1125,2026-02-10,Arta Krasniqi,-50
+1126,2026-01-05,Besnik Hoxha,75
+1127,2026-03-15,Elira Gashi,75
+1128,"Jan 5, 2026",Liridona Mustafa,-20
+1129,2026-03-15,BESNIK HOXHA,
+1130,"Feb 10, 2026",Arta Krasniqi,-20
+1131,"Mar 15, 2026",Arta  Krasniqi,-50
+1132,2026-02-10,Arta Krasniqi,75
+1133,2026-03-15,BESNIK HOXHA,-50
+1134,05/01/2026,elira gashi,
+1135,"Jan 5, 2026",Arta Krasniqi,
+1136,10/02/2026,Besnik Hoxha,50
+1137,2026-02-10,elira gashi,25
+1138,"Feb 10, 2026",Arta Krasniqi,-50
+1139,2026-03-15,arta krasniqi,50
+1140,2026-03-15,Elira Gashi,-20
+1141,invalid-date,Arta Krasniqi,
+1142,invalid-date,Arta Krasniqi,100
+1143,05/01/2026,GENT SHALA,25
+1144,"Feb 10, 2026",elira gashi,100
+1145,10/02/2026,ARTA KRASNIQI,50
+1146,10/02/2026,Arta Krasniqi ,-50
+1147,2026-02-10,BESNIK HOXHA,75
+1148,2026-02-10,Arta  Krasniqi,50
+1149,invalid-date,BESNIK HOXHA,-20
+1150,invalid-date,Arta Krasniqi,-20
+1151,05/01/2026,ARTA KRASNIQI,75
+1152,2026-03-15,ARTA KRASNIQI,50
+1153,15/03/2026,ARTA KRASNIQI,-20
+1154,15/03/2026,ARTA KRASNIQI,-50
+1155,10/02/2026,Arta Krasniqi ,100
+1156,2026-02-10,elira gashi,-50
+1157,"Feb 10, 2026",arta krasniqi,100
+1158,10/02/2026,Besnik Hoxha,
+1159,05/01/2026,GENT SHALA,-20
+1160,2026-01-05,arta krasniqi,25
+1161,"Mar 15, 2026",Arta Krasniqi,-20
+1162,05/01/2026,Arta Krasniqi,75
+1163,2026-01-05,ARTA KRASNIQI,75
+1164,"Jan 5, 2026",BESNIK HOXHA,50
+1165,"Feb 10, 2026",Elira Gashi,-20
+1166,15/03/2026,Arta Krasniqi,-50
+1167,2026-02-10,arta krasniqi,75
+1168,2026-02-10,Arta Krasniqi,25
+1169,15/03/2026,ARTA KRASNIQI,100
+1170,"Mar 15, 2026",arta krasniqi,50
+1171,2026-03-15,arta krasniqi,-50
+1172,15/03/2026,Arta Krasniqi,-50
+1173,"Feb 10, 2026",Arta Krasniqi,25
+1174,invalid-date,Liridona Mustafa,-50
+1175,2026-02-10,Arta Krasniqi,100
+1176,2026-03-15,GENT SHALA,75
+1177,2026-01-05,Drita Berisha,50
+1178,2026-03-15,Elira Gashi,50
+1179,"Mar 15, 2026",Arta Krasniqi,50
+1180,05/01/2026,Besnik Hoxha,50
+1181,invalid-date,Arta Krasniqi,50
+1182,2026-03-15,Arta Krasniqi,-20
+1183,invalid-date,arta krasniqi,75
+1184,"Jan 5, 2026",Elira Gashi,50
+1185,2026-02-10,Arta Krasniqi,25
+1186,"Feb 10, 2026",elira gashi,75
+1187,"Mar 15, 2026",ARTA KRASNIQI,100
+1188,2026-02-10,arta krasniqi,-20
+1189,2026-01-05,ARTA KRASNIQI,100
+1190,2026-03-15,arta krasniqi,25
+1191,2026-02-10,BESNIK HOXHA,-20
+1192,"Feb 10, 2026",Liridona Mustafa,-20
+1193,2026-03-15,Arta Krasniqi,100
+1194,10/02/2026,Arta Krasniqi ,75
+1195,"Mar 15, 2026",BESNIK HOXHA,75
+1196,15/03/2026,arta krasniqi,75
+1197,10/02/2026,Arta Krasniqi ,25
+1198,10/02/2026,arta krasniqi,-20
+1199,invalid-date,BESNIK HOXHA,
+1200,05/01/2026,arta krasniqi,-20
