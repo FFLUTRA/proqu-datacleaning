@@ -1,21 +1,12 @@
 
 import unittest
 
-
-def validate_amount(amount_text):
-    try:
-        amount = float(amount_text)
-
-        if amount <= 0:
-            return False, "Amount must be greater than zero"
-
-        return True, None
-
-    except ValueError:
-        if amount_text.strip() == "":
-            return False, "Missing amount"
-
-        return False, "Non-numeric amount"
+from src.cleaning_rules import (
+    parse_order_date,
+    validate_amount,
+    is_duplicate_order,
+    normalize_customer_name
+)
 
 
 class TestOrderCleaning(unittest.TestCase):
@@ -23,33 +14,33 @@ class TestOrderCleaning(unittest.TestCase):
     def test_duplicate_order_detection(self):
         seen_order_ids = set()
 
-        first_order = "ORD001"
-        second_order = "ORD001"
-
-        self.assertNotIn(first_order, seen_order_ids)
-        seen_order_ids.add(first_order)
-
-        self.assertIn(second_order, seen_order_ids)
+        self.assertFalse(is_duplicate_order("ORD001", seen_order_ids))
+        self.assertTrue(is_duplicate_order("ORD001", seen_order_ids))
 
     def test_invalid_amounts(self):
-        self.assertEqual(
-            validate_amount(""),
-            (False, "Missing amount")
-        )
-
+        self.assertEqual(validate_amount(""), (None, "Missing amount"))
         self.assertEqual(
             validate_amount("-50"),
-            (False, "Amount must be greater than zero")
+            (None, "Amount must be greater than zero")
         )
-
         self.assertEqual(
             validate_amount("abc"),
-            (False, "Non-numeric amount")
+            (None, "Non-numeric amount")
         )
+        self.assertEqual(validate_amount("100"), (100.0, None))
 
+    def test_supported_date_formats(self):
+        self.assertIsNotNone(parse_order_date("2026-01-15"))
+        self.assertIsNotNone(parse_order_date("15/01/2026"))
+        self.assertIsNotNone(parse_order_date("Jan 15, 2026"))
+
+    def test_invalid_date(self):
+        self.assertIsNone(parse_order_date("not-a-date"))
+
+    def test_customer_name_normalization(self):
         self.assertEqual(
-            validate_amount("100"),
-            (True, None)
+            normalize_customer_name("  arta   krasniqi  "),
+            "Arta Krasniqi"
         )
 
 

@@ -1,3 +1,4 @@
+
 # Shop Orders Data Cleaning & Analytics
 
 ## Project Overview
@@ -19,23 +20,30 @@ proqu-datacleaning/
 │   └── quality_summary.json
 ├── src/
 │   ├── generate_data.py
-│   └── clean_data.py
+│   ├── clean_data.py
+│   └── cleaning_rules.py
+├── tests/
+│   └── test_clean_data.py
 ├── dashboard/
 │   ├── index.html
 │   ├── style.css
 │   └── script.js
+├── .gitignore
 └── README.md
 ```
 
 ## Data Cleaning Process
 
 ### 1. Duplicate Detection
+
 - Uses `order_id` to identify duplicate orders.
 - Keeps the first occurrence of each order ID.
 - Skips subsequent occurrences and counts them separately.
 
 ### 2. Date Validation
+
 Supports the following date formats:
+
 - `YYYY-MM-DD`
 - `DD/MM/YYYY`
 - `Mon DD, YYYY`
@@ -43,17 +51,24 @@ Supports the following date formats:
 Dates that cannot be parsed are rejected and recorded with a validation reason.
 
 ### 3. Amount Validation
+
 - Accepts valid numeric amounts greater than zero.
 - Rejects missing, blank, non-numeric, zero, and negative amounts.
 - Records the corresponding rejection reason.
 
 ### 4. Customer Name Normalization
+
 - Removes unnecessary leading, trailing, and extra spaces.
 - Converts customer names to title case.
 - Helps standardize customer records for reporting.
 
 ### 5. Rejected Records
-Invalid orders are stored in `rejected_orders.csv` with their corresponding rejection reasons. When a record contains multiple validation issues, all applicable reasons are recorded.
+
+Invalid orders are stored in `rejected_orders.csv` with their corresponding rejection reasons.
+
+When a record contains multiple validation issues, all applicable reasons are recorded.
+
+Duplicate records are handled separately and are not included in the rejected orders file.
 
 ## Data Quality Results
 
@@ -96,30 +111,53 @@ The cleaning process also calculates monthly revenue and identifies the five hig
 ## How to Run
 
 ### Requirements
+
 - Python 3
 - Visual Studio Code (recommended)
 - Live Server extension for the dashboard
 
-### Step 1: Generate the Dataset
+### Step 1: Clone the Repository
 
 ```bash
-python src/generate_data.py
+git clone https://github.com/FFLUTRA/proqu-datacleaning.git
+cd proqu-datacleaning
 ```
 
-This generates the sample raw orders dataset.
-
 ### Step 2: Clean and Process the Data
+
+The repository includes a sample raw dataset in `data/raw_orders.csv`.
+
+Run:
 
 ```bash
 python src/clean_data.py
 ```
 
 This processes the raw dataset and generates:
+
 - `clean_orders.csv`
 - `rejected_orders.csv`
 - `quality_summary.json`
 
-### Step 3: Open the Dashboard
+### Step 3: Run Automated Tests
+
+Run the following command from the project root directory:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+The tests verify:
+
+- Duplicate order detection.
+- Amount validation.
+- Supported date formats.
+- Invalid date handling.
+- Customer name normalization.
+
+All five automated tests should pass.
+
+### Step 4: Open the Dashboard
 
 1. Open the project folder in Visual Studio Code.
 2. Install the Live Server extension if it is not already installed.
@@ -127,6 +165,18 @@ This processes the raw dataset and generates:
 4. Right-click and select **Open with Live Server**.
 
 The dashboard loads the generated data files and presents the results in an interactive interface.
+
+### Optional: Generate a New Sample Dataset
+
+To generate a new sample dataset, run:
+
+```bash
+python src/generate_data.py
+```
+
+This replaces the existing raw sample dataset with newly generated records. Run the cleaning script again afterward to process it.
+
+Because the sample data is generated with random variations, the results may differ from the reported metrics.
 
 ## Interactive Dashboard
 
@@ -140,6 +190,44 @@ The dashboard provides:
 - Rejected orders with validation reasons.
 - Order search and pagination.
 
+## Automated Testing
+
+Automated tests are implemented using Python's built-in `unittest` framework.
+
+The tests cover important data cleaning rules by directly testing the functions used by the cleaning process.
+
+The test suite includes checks for duplicate detection, amount validation, supported and invalid dates, and customer name normalization.
+
+## Decisions, Limitations & Future Improvements
+
+### Key Decisions
+
+- The first occurrence of each `order_id` is kept, while subsequent duplicates are skipped.
+- Three date formats are supported to handle inconsistent input data.
+- Orders with unreadable dates are rejected rather than assigned an assumed date.
+- Amounts must be numeric and greater than zero.
+- Rejected records retain their original values and include clear rejection reasons.
+- Customer names are standardized by removing extra spaces and applying title case.
+
+### Limitations
+
+- Customer name normalization handles differences in spacing and capitalization, but does not automatically correct spelling variations.
+- Only the three specified date formats are supported.
+- The project uses CSV files rather than a database.
+- The sample dataset is relatively small and designed for demonstration purposes.
+- The dashboard does not include user authentication or data editing functionality.
+
+### Future Improvements
+
+With more time, I would:
+
+- Implement fuzzy matching to identify possible customer name spelling variations.
+- Add support for more date formats and input validation edge cases.
+- Introduce database storage for larger datasets.
+- Expand automated tests to cover more data quality scenarios.
+- Add automated testing for the dashboard.
+- Improve scalability and performance for larger datasets.
+
 ## Technologies Used
 
 - Python
@@ -149,14 +237,18 @@ The dashboard provides:
 - JavaScript
 - JSON
 - Git and GitHub
+- Python unittest
 
 ## AI Assistance
 
 AI tools were used during development for guidance, code explanations, debugging, reviewing implementation ideas, and improving the dashboard and documentation.
 
-The generated suggestions were reviewed, tested, and adapted as part of the development process. The project is intended to demonstrate an understanding of the data cleaning workflow and the decisions behind its implementation.
+The generated suggestions were reviewed, tested, and adapted as part of the development process.
+
+The project is intended to demonstrate an understanding of the data cleaning workflow and the decisions behind its implementation.
 
 ---
 
-**Project:** Shop Orders Data Cleaning & Analytics  
+**Project:** Shop Orders Data Cleaning & Analytics
+
 **Repository:** [GitHub – proqu-datacleaning](https://github.com/FFLUTRA/proqu-datacleaning)

@@ -1,7 +1,13 @@
 
 import csv
 import json
-from datetime import datetime
+
+from cleaning_rules import (
+    parse_order_date,
+    validate_amount,
+    is_duplicate_order,
+    normalize_customer_name
+)
 
 clean_orders = []
 rejected_orders = []
@@ -12,8 +18,6 @@ invalid_date_count = 0
 invalid_amount_count = 0
 total_records = 0
 
-date_formats = ["%Y-%m-%d", "%d/%m/%Y", "%b %d, %Y"]
-
 with open("data/raw_orders.csv", "r", newline="", encoding="utf-8") as file:
     reader = csv.DictReader(file)
 
@@ -23,42 +27,16 @@ with open("data/raw_orders.csv", "r", newline="", encoding="utf-8") as file:
         order_id = row["order_id"].strip()
 
         # Keep the first occurrence of each order ID
-        if order_id in seen_order_ids:
+        if is_duplicate_order(order_id, seen_order_ids):
             duplicate_count += 1
             print("Duplicate order:", order_id)
             continue
 
-        seen_order_ids.add(order_id)
-
         # Validate date
-        order_date = None
-
-        for date_format in date_formats:
-            try:
-                order_date = datetime.strptime(
-                    row["order_date"].strip(),
-                    date_format
-                )
-                break
-            except ValueError:
-                continue
+        order_date = parse_order_date(row["order_date"])
 
         # Validate amount
-        amount_text = row["amount"].strip()
-        amount = None
-        amount_error = None
-
-        try:
-            amount = float(amount_text)
-
-            if amount <= 0:
-                amount_error = "Amount must be greater than zero"
-
-        except ValueError:
-            if amount_text == "":
-                amount_error = "Missing amount"
-            else:
-                amount_error = "Non-numeric amount"
+        amount, amount_error = validate_amount(row["amount"])
 
         # Collect all validation errors
         reasons = []
@@ -83,9 +61,9 @@ with open("data/raw_orders.csv", "r", newline="", encoding="utf-8") as file:
             continue
 
         # Normalize customer name
-        customer_name = " ".join(
-            row["customer_name"].split()
-        ).title()
+        customer_name = normalize_customer_name(
+            row["customer_name"]
+        )
 
         clean_orders.append({
             "order_id": order_id,
